@@ -1,0 +1,456 @@
+[
+  {
+    "slug": "monstera-deliciosa",
+    "commonName": "Monstera Deliciosa",
+    "otherNames": [
+      "Swiss Cheese Plant",
+      "Split-Leaf Philodendron"
+    ],
+    "scientificName": "Monstera deliciosa",
+    "family": "Araceae",
+    "light": "Bright indirect",
+    "lightDetail": "Thrives in bright, indirect light. Tolerates medium light but grows slower and produces fewer fenestrations. Avoid direct midday sun, which scorches leaves.",
+    "water": "Weekly",
+    "waterDetail": "Water when the top 2–3 cm of soil is dry, roughly once a week in summer and every 10–14 days in winter. Allow excess to drain fully; never let it sit in water.",
+    "humidity": "Medium-high",
+    "humidityPct": "60%+",
+    "tempMinC": 18,
+    "tempMaxC": 27,
+    "difficulty": "Easy",
+    "growthRate": "Fast",
+    "matureSize": "2–3 m indoors",
+    "petSafe": false,
+    "toxicTo": [
+      "cats",
+      "dogs"
+    ],
+    "toxicityDetail": "Contains insoluble calcium oxalate crystals. Ingestion causes oral irritation, intense burning of the mouth, drooling, vomiting, and difficulty swallowing in cats and dogs. Source: ASPCA.",
+    "toxicPrinciple": "Insoluble calcium oxalates",
+    "nativeRegion": "Southern Mexico, Central America",
+    "commonProblems": [
+      {
+        "problem": "Yellowing leaves",
+        "cause": "Most often overwatering; check that soil drains and isn't waterlogged."
+      },
+      {
+        "problem": "No fenestrations (splits)",
+        "cause": "Insufficient light or a young plant; move to brighter indirect light."
+      },
+      {
+        "problem": "Brown leaf edges",
+        "cause": "Low humidity or inconsistent watering."
+      }
+    ],
+    "propagation": "Stem cuttings with a node, rooted in water or directly in moist soil.",
+    "soil": "Well-draining aroid mix (bark, perlite, peat).",
+    "fertilizer": "Balanced liquid fertilizer monthly during spring and summer."
+  },
+  {
+    "slug": "epipremnum-aureum",
+    "commonName": "Pothos",
+    "otherNames": [
+      "Golden Pothos",
+      "Devil's Ivy",
+      "Money Plant"
+    ],
+    "scientificName": "Epipremnum aureum",
+    "family": "Araceae",
+    "light": "Low to bright indirect",
+    "lightDetail": "Extremely adaptable. Grows in low light to bright indirect light. Variegation is stronger in brighter light; solid green tolerates dim corners well.",
+    "water": "Every 1–2 weeks",
+    "waterDetail": "Let the soil dry out almost completely between waterings. Pothos is drought-tolerant and far more forgiving of underwatering than overwatering.",
+    "humidity": "Low-medium",
+    "humidityPct": "40%+",
+    "tempMinC": 15,
+    "tempMaxC": 29,
+    "difficulty": "Very easy",
+    "growthRate": "Fast",
+    "matureSize": "Vines 2–3 m+",
+    "petSafe": false,
+    "toxicTo": [
+      "cats",
+      "dogs"
+    ],
+    "toxicityDetail": "Contains insoluble calcium oxalate crystals. Ingestion causes oral irritation, burning of the mouth and lips, excessive drooling, vomiting, and difficulty swallowing. Source: ASPCA.",
+    "toxicPrinciple": "Insoluble calcium oxalates",
+    "nativeRegion": "French Polynesia (Society Islands)",
+    "commonProblems": [
+      {
+        "problem": "Leggy, sparse vines",
+        "cause": "Too little light; move closer to a window and prune to encourage bushiness."
+      },
+      {
+        "problem": "Yellow leaves",
+        "cause": "Overwatering or root rot; let soil dry more between waterings."
+      },
+      {
+        "problem": "Loss of variegation",
+        "cause": "Light too low; brighter indirect light restores pattern on new growth."
+      }
+    ],
+    "propagation": "Cuttings with at least one node root readily in water within 1–2 weeks.",
+    "soil": "Standard well-draining potting mix.",
+    "fertilizer": "Light monthly feeding in growing season; tolerates neglect."
+  },
+  {
+    "slug": "chlorophytum-comosum",
+    "commonName": "Spider Plant",
+    "otherNames": [
+      "Airplane Plant",
+      "Ribbon Plant",
+      "Hen and Chickens"
+    ],
+    "scientificName": "Chlorophytum comosum",
+    "family": "Asparagaceae",
+    "light": "Bright indirect",
+    "lightDetail": "Prefers bright indirect light but tolerates lower light. Direct sun can scorch the leaf tips. Brighter light produces more pups (offshoots).",
+    "water": "Weekly",
+    "waterDetail": "Keep lightly moist in summer; let the top of the soil dry in winter. Sensitive to fluoride and chlorine in tap water—use filtered or rainwater if tips brown.",
+    "humidity": "Medium",
+    "humidityPct": "40–60%",
+    "tempMinC": 13,
+    "tempMaxC": 27,
+    "difficulty": "Very easy",
+    "growthRate": "Fast",
+    "matureSize": "30–45 cm tall, trailing pups",
+    "petSafe": true,
+    "toxicTo": [],
+    "toxicityDetail": "Non-toxic to cats and dogs per the ASPCA. One of the most popular genuinely pet-safe houseplants. Cats may still chew the dangling leaves—harmless but can cause mild stomach upset if eaten in quantity.",
+    "toxicPrinciple": "None",
+    "nativeRegion": "Coastal South Africa",
+    "commonProblems": [
+      {
+        "problem": "Brown leaf tips",
+        "cause": "Fluoride/chlorine in tap water, or low humidity; switch to filtered water."
+      },
+      {
+        "problem": "Pale or limp leaves",
+        "cause": "Too much direct sun or underwatering."
+      },
+      {
+        "problem": "No pups (babies)",
+        "cause": "Plant is too young or light is too low; mature, well-lit plants produce more."
+      }
+    ],
+    "propagation": "Pot up the plantlets (pups) that form on the runners; they root quickly.",
+    "soil": "Standard well-draining potting mix.",
+    "fertilizer": "Balanced fertilizer 1–2x monthly in spring and summer."
+  },
+  {
+    "slug": "sansevieria-trifasciata",
+    "commonName": "Snake Plant",
+    "otherNames": [
+      "Mother-in-Law's Tongue",
+      "Dracaena trifasciata",
+      "Saint George's Sword"
+    ],
+    "scientificName": "Dracaena trifasciata",
+    "family": "Asparagaceae",
+    "light": "Low to bright indirect",
+    "lightDetail": "Tolerates very low light but grows fastest in bright indirect light. One of the few plants that handles a dim room and irregular care without complaint.",
+    "water": "Every 2–3 weeks",
+    "waterDetail": "Highly drought-tolerant. Let soil dry completely between waterings; water sparingly in winter. Overwatering and root rot are the main killers.",
+    "humidity": "Low",
+    "humidityPct": "Any",
+    "tempMinC": 15,
+    "tempMaxC": 29,
+    "difficulty": "Very easy",
+    "growthRate": "Slow",
+    "matureSize": "0.6–1.2 m tall",
+    "petSafe": false,
+    "toxicTo": [
+      "cats",
+      "dogs"
+    ],
+    "toxicityDetail": "Contains saponins. Ingestion causes nausea, vomiting, and diarrhea in cats and dogs. Generally mild but unpleasant. Source: ASPCA.",
+    "toxicPrinciple": "Saponins",
+    "nativeRegion": "West Africa (Nigeria to Congo)",
+    "commonProblems": [
+      {
+        "problem": "Mushy, falling leaves",
+        "cause": "Overwatering and root rot; reduce watering drastically."
+      },
+      {
+        "problem": "Wrinkled leaves",
+        "cause": "Underwatering—rare, but water if leaves pucker."
+      },
+      {
+        "problem": "Leaves bending over",
+        "cause": "Too little light or overwatering."
+      }
+    ],
+    "propagation": "Division of the rhizome, or leaf cuttings (slow; variegation is lost from leaf cuttings).",
+    "soil": "Free-draining cactus/succulent mix.",
+    "fertilizer": "Minimal—feed once or twice in summer only."
+  },
+  {
+    "slug": "spathiphyllum-wallisii",
+    "commonName": "Peace Lily",
+    "otherNames": [
+      "White Sail Plant",
+      "Spathe Flower"
+    ],
+    "scientificName": "Spathiphyllum wallisii",
+    "family": "Araceae",
+    "light": "Low to medium indirect",
+    "lightDetail": "Tolerates low light, blooms better in medium indirect light. Keep out of direct sun. A classic choice for offices and dim rooms.",
+    "water": "Weekly",
+    "waterDetail": "Likes consistently moist (not soggy) soil. Dramatically droops when thirsty and recovers fast after watering—a convenient built-in signal.",
+    "humidity": "High",
+    "humidityPct": "60%+",
+    "tempMinC": 18,
+    "tempMaxC": 30,
+    "difficulty": "Easy",
+    "growthRate": "Medium",
+    "matureSize": "40–65 cm",
+    "petSafe": false,
+    "toxicTo": [
+      "cats",
+      "dogs"
+    ],
+    "toxicityDetail": "Contains insoluble calcium oxalate crystals. Ingestion causes oral irritation, burning of the mouth and lips, drooling, vomiting, and difficulty swallowing. Note: not a true lily and not the deadly-to-cats type, but still toxic. Source: ASPCA.",
+    "toxicPrinciple": "Insoluble calcium oxalates",
+    "nativeRegion": "Tropical Americas",
+    "commonProblems": [
+      {
+        "problem": "Drooping leaves",
+        "cause": "Usually thirst—water and it perks up within hours; chronic drooping means root rot."
+      },
+      {
+        "problem": "Brown leaf tips",
+        "cause": "Low humidity, tap water minerals, or over-fertilizing."
+      },
+      {
+        "problem": "No flowers",
+        "cause": "Too little light; move to brighter indirect light."
+      }
+    ],
+    "propagation": "Division of the root clump during repotting.",
+    "soil": "Rich, well-draining potting mix that retains some moisture.",
+    "fertilizer": "Balanced fertilizer every 6–8 weeks in growing season."
+  },
+  {
+    "slug": "ficus-lyrata",
+    "commonName": "Fiddle Leaf Fig",
+    "otherNames": [
+      "Banjo Fig"
+    ],
+    "scientificName": "Ficus lyrata",
+    "family": "Moraceae",
+    "light": "Bright indirect",
+    "lightDetail": "Needs bright indirect light and a stable position—dislikes being moved. Some gentle morning direct sun is fine. Insufficient light causes leaf drop.",
+    "water": "Weekly",
+    "waterDetail": "Water when the top 3–5 cm of soil is dry. Consistency matters; this plant punishes both over- and underwatering with dropped leaves.",
+    "humidity": "Medium-high",
+    "humidityPct": "50%+",
+    "tempMinC": 16,
+    "tempMaxC": 27,
+    "difficulty": "Moderate",
+    "growthRate": "Medium",
+    "matureSize": "2–3 m indoors",
+    "petSafe": false,
+    "toxicTo": [
+      "cats",
+      "dogs"
+    ],
+    "toxicityDetail": "Sap contains proteolytic enzymes and ficin. Ingestion causes mouth and skin irritation, drooling, and vomiting in cats and dogs. Source: ASPCA.",
+    "toxicPrinciple": "Insoluble calcium oxalates / ficin sap",
+    "nativeRegion": "Western Africa lowland rainforest",
+    "commonProblems": [
+      {
+        "problem": "Dropping leaves",
+        "cause": "Stress from moving, draft, or inconsistent watering; keep conditions stable."
+      },
+      {
+        "problem": "Brown spots",
+        "cause": "Either root rot (dark, mushy) or sunburn (crisp, light); diagnose by texture."
+      },
+      {
+        "problem": "Leaning toward light",
+        "cause": "Rotate occasionally and provide even bright light."
+      }
+    ],
+    "propagation": "Stem or leaf-bud cuttings rooted in water or soil.",
+    "soil": "Well-draining, fertile potting mix.",
+    "fertilizer": "Feed monthly in spring and summer with a balanced fertilizer."
+  },
+  {
+    "slug": "calathea-orbifolia",
+    "commonName": "Calathea Orbifolia",
+    "otherNames": [
+      "Prayer Plant (broad sense)",
+      "Goeppertia orbifolia"
+    ],
+    "scientificName": "Goeppertia orbifolia",
+    "family": "Marantaceae",
+    "light": "Medium indirect",
+    "lightDetail": "Medium to bright indirect light only. Direct sun fades and scorches the silvery stripes. A shaded interior spot suits it well.",
+    "water": "Every few days / keep moist",
+    "waterDetail": "Keep evenly moist with filtered or distilled water—very sensitive to tap water chemicals. Never let it dry out completely or stay soggy.",
+    "humidity": "High",
+    "humidityPct": "60–80%",
+    "tempMinC": 18,
+    "tempMaxC": 26,
+    "difficulty": "Hard",
+    "growthRate": "Medium",
+    "matureSize": "0.6–1 m",
+    "petSafe": true,
+    "toxicTo": [],
+    "toxicityDetail": "Non-toxic to cats and dogs per the ASPCA. All Calathea/Goeppertia species are pet-safe, making them a favorite for homes with animals—though they demand high humidity and care.",
+    "toxicPrinciple": "None",
+    "nativeRegion": "Eastern Bolivia",
+    "commonProblems": [
+      {
+        "problem": "Crispy brown edges",
+        "cause": "Low humidity or tap water minerals; raise humidity and switch to filtered water."
+      },
+      {
+        "problem": "Curling leaves",
+        "cause": "Underwatering or low humidity."
+      },
+      {
+        "problem": "Fading pattern",
+        "cause": "Too much direct light."
+      }
+    ],
+    "propagation": "Division at the root during repotting; tricky and slow.",
+    "soil": "Light, moisture-retentive, well-draining mix.",
+    "fertilizer": "Diluted balanced fertilizer monthly in growing season."
+  },
+  {
+    "slug": "zamioculcas-zamiifolia",
+    "commonName": "ZZ Plant",
+    "otherNames": [
+      "Zanzibar Gem",
+      "Zuzu Plant",
+      "Eternity Plant"
+    ],
+    "scientificName": "Zamioculcas zamiifolia",
+    "family": "Araceae",
+    "light": "Low to bright indirect",
+    "lightDetail": "Tolerates very low light and fluorescent-only offices. Grows faster in bright indirect light. Nearly indestructible.",
+    "water": "Every 2–3 weeks",
+    "waterDetail": "Stores water in its rhizomes and tolerates long droughts. Let soil dry fully; overwatering causes rhizome rot, the main cause of death.",
+    "humidity": "Low",
+    "humidityPct": "Any",
+    "tempMinC": 15,
+    "tempMaxC": 29,
+    "difficulty": "Very easy",
+    "growthRate": "Slow",
+    "matureSize": "0.6–1 m",
+    "petSafe": false,
+    "toxicTo": [
+      "cats",
+      "dogs"
+    ],
+    "toxicityDetail": "Contains insoluble calcium oxalate crystals. Ingestion causes oral irritation, drooling, and vomiting in cats and dogs. The sap can also irritate human skin. Source: ASPCA.",
+    "toxicPrinciple": "Insoluble calcium oxalates",
+    "nativeRegion": "Eastern Africa (Kenya to South Africa)",
+    "commonProblems": [
+      {
+        "problem": "Yellowing leaves",
+        "cause": "Overwatering and rhizome rot; water much less."
+      },
+      {
+        "problem": "Leggy growth",
+        "cause": "Very low light; move somewhere brighter."
+      },
+      {
+        "problem": "Wrinkled stems",
+        "cause": "Extreme underwatering—rare, but water if it occurs."
+      }
+    ],
+    "propagation": "Leaf cuttings (very slow, months) or rhizome division.",
+    "soil": "Free-draining mix; cactus mix works well.",
+    "fertilizer": "Feed lightly once or twice in summer."
+  },
+  {
+    "slug": "maranta-leuconeura",
+    "commonName": "Prayer Plant",
+    "otherNames": [
+      "Herringbone Plant",
+      "Rabbit's Foot"
+    ],
+    "scientificName": "Maranta leuconeura",
+    "family": "Marantaceae",
+    "light": "Medium indirect",
+    "lightDetail": "Medium indirect light. Leaves fold up at night ('praying') and open by day. Direct sun bleaches the markings.",
+    "water": "Keep moist",
+    "waterDetail": "Keep soil consistently lightly moist with filtered water; sensitive to tap water. Reduce slightly in winter but never let it fully dry.",
+    "humidity": "High",
+    "humidityPct": "60%+",
+    "tempMinC": 18,
+    "tempMaxC": 27,
+    "difficulty": "Moderate",
+    "growthRate": "Medium",
+    "matureSize": "20–30 cm tall, trailing",
+    "petSafe": true,
+    "toxicTo": [],
+    "toxicityDetail": "Non-toxic to cats and dogs per the ASPCA. A genuinely pet-safe trailing plant with striking patterned foliage.",
+    "toxicPrinciple": "None",
+    "nativeRegion": "Brazilian rainforest",
+    "commonProblems": [
+      {
+        "problem": "Brown crispy tips",
+        "cause": "Low humidity or tap water; raise humidity, use filtered water."
+      },
+      {
+        "problem": "Faded leaves",
+        "cause": "Too much light."
+      },
+      {
+        "problem": "Leaves not moving",
+        "cause": "Stress from inconsistent care; stabilize conditions."
+      }
+    ],
+    "propagation": "Division or stem cuttings at a node.",
+    "soil": "Moisture-retentive, well-draining mix.",
+    "fertilizer": "Diluted balanced fertilizer every 2 weeks in growing season."
+  },
+  {
+    "slug": "aloe-vera",
+    "commonName": "Aloe Vera",
+    "otherNames": [
+      "Medicinal Aloe",
+      "True Aloe"
+    ],
+    "scientificName": "Aloe barbadensis miller",
+    "family": "Asphodelaceae",
+    "light": "Bright direct to indirect",
+    "lightDetail": "Loves bright light, including some direct sun. A sunny windowsill is ideal. Too little light causes flat, leggy, weak growth.",
+    "water": "Every 2–3 weeks",
+    "waterDetail": "A succulent—let soil dry completely, then water deeply. Water far less in winter. Overwatering causes mushy rot.",
+    "humidity": "Low",
+    "humidityPct": "Any",
+    "tempMinC": 13,
+    "tempMaxC": 29,
+    "difficulty": "Easy",
+    "growthRate": "Slow-medium",
+    "matureSize": "30–60 cm",
+    "petSafe": false,
+    "toxicTo": [
+      "cats",
+      "dogs"
+    ],
+    "toxicityDetail": "Contains saponins and anthraquinones. Ingestion causes vomiting, diarrhea, lethargy, and changes in urine color in cats and dogs. Source: ASPCA.",
+    "toxicPrinciple": "Saponins, anthraquinones",
+    "nativeRegion": "Arabian Peninsula (cultivated worldwide)",
+    "commonProblems": [
+      {
+        "problem": "Mushy, translucent leaves",
+        "cause": "Overwatering and rot; cut back water sharply."
+      },
+      {
+        "problem": "Flat, spreading growth",
+        "cause": "Too little light; move to a sunnier spot."
+      },
+      {
+        "problem": "Brown/red leaves",
+        "cause": "Sun stress (often harmless) or underwatering."
+      }
+    ],
+    "propagation": "Separate and pot up the offsets ('pups') at the base.",
+    "soil": "Gritty cactus/succulent mix with excellent drainage.",
+    "fertilizer": "Minimal—feed once in spring with a diluted succulent fertilizer."
+  }
+]
